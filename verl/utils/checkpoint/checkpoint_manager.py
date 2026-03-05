@@ -167,3 +167,4 @@ def remove_obsolete_ckpt(
             print(f"Removed obsolete checkpoint: {folder_path}")
         except Exception as e:
             print(f"Failed to remove {folder_path}: {e}")
+            
